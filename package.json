@@ -1,0 +1,29 @@
+{
+  "name": "change-calc",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "author": "Peter Marinov (JQ) <p@p34.eu>",
+  "keywords": [
+    "calculator",
+    "change",
+    "currency-converter",
+    "payment",
+    "resto",
+    "vue",
+    "pwa"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.2.4",
+    "vite-plugin-sitemap": "^0.8.2"
+  }
+}
